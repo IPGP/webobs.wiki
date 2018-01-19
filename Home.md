@@ -10,10 +10,12 @@ While the WebObs code is still under restricted access IPGP/SVN, this page summa
 * **{request form}:** PAPER_SIZE seems ignored
 * **{request results}:** old jobs still appear in list after delete ?
 * **{MC}:** cannot select date for lastevents
+* **{MC}:** selection of only one day doesn't work and selects the full week
 
 # Todo list
 
 ## Urgent and/or easy to do
+* add a parameter to MC3.conf to select the MSEEDREQ_CGI 'all' parameter (currently hard coded in mc3.pl)
 
 ## Less urgent and/or medium dev
 * "send" button in forms -> all bold and right position
@@ -21,6 +23,7 @@ While the WebObs code is still under restricted access IPGP/SVN, this page summa
 * makes a grid status ?
 * adds event postboard for SEFRAN3 alerts
 * allows upload of user DEM
+* mseedreq.pl ask for a seedlink to arclink delay in full number of hours, needs to either support decimal numbers or to round to the nearest integer
 
 ## Long term and/or heavy dev
 
