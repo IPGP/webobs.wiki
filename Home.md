@@ -1,6 +1,8 @@
 Welcome to the WebObs wiki!
 
-While the WebObs code is still under restricted access IPGP/SVN, this page summarizes the tofix and todo lists.
+This page summarizes the tofix and todo lists.
+
+For WebObs users and administrators, main documentation can be found in the user's manual PDF.
 
 
 # Tofix list
