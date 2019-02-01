@@ -2,7 +2,7 @@ Welcome to the WebObs wiki!
 
 This page summarizes the tofix and todo lists.
 
-For WebObs users and administrators, main documentation can be found in the user's manual PDF.
+For WebObs users and administrators, main documentation can be found in the [user's manual PDF](https://github.com/IPGP/webobs/blob/master/DOC/user-manual/WebObs_Manual.pdf).
 
 
 # Tofix list
