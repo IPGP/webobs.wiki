@@ -4,7 +4,7 @@ The SEFRAN3 is a graphical interface to operate seismic data flux, multi-channel
 
 To run SEFRAN3 totally locally, that is to say without a connection to an observatory network in real-time, a portable fdsnws dataselect server can be implemented and connected to a SEFRAN3 using local miniSEED formatted data. This server requires a data index to serve data from a repository. We proposed to used Mseedindex to synchronize miniSEED data with a database that can be either PostgreSQL or SQLite. Here, SQLite is privileged to manage data stored locally. An overview of the architecture is presented in the figure:
 
-[[images/LocalSEFRAN3Overview.png]]
+[[/images/LocalSEFRAN3Overview.png | height=160px]]
 
 # Installation
 
