@@ -87,8 +87,9 @@ PUS   VG.MEPAS.00.HHZ	9.99001E+08	hpbu3,0.2	5e-5	"#008800" 1,0,50,lin
     * XEQ1: $WEBOBS{JOB_MCC} sefran3
     * XEQ2: SEFRAN3
     * XEQ3:  start date (Date format is yyyymmddHHMMSS but can be given partially, e.g. 20210409 )
-    * (Optional) LOGPATH (specify the directory for JOB's STDOUT and STDERR), RES (JOB's RESOURCE), MAXSYSLOAD (CPU LOAD THRESHOLD), UID (UID to be used for end-of-job notication).
-* Submit the job. 
+    * (Optional) LOGPATH (specify the directory for JOB's STDOUT and STDERR), RES (JOB's RESOURCE), MAXSYSLOAD (CPU LOAD THRESHOLD), UID (UID to be used for end-of-job notication)
+    * Validity: unchecked
+* Submit the job manually. 
 
 Make sure to look into the run and log file for errors if things are not working as wanted.
 
